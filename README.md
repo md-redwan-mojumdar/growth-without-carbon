@@ -2,6 +2,8 @@
 
 Can countries grow their economies while cutting CO₂? This project answers that with a reproducible pipeline, panel regressions and an interactive page.
 
+**Live page:** https://mdredwanmojumdar-wq.github.io/growth-without-carbon/
+
 ## Findings (2000 to 2022)
 
 - **26 of 113** countries with trade-adjusted data grew GDP while CO₂ fell both inside their borders and in what they consume. For 20 of them, both declines are statistically clear at the 95% level.
