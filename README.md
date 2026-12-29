@@ -2,9 +2,9 @@
 
 Can countries grow their economies while cutting CO₂? This project answers that with a reproducible pipeline, panel regressions and an interactive page.
 
-**Live page:** https://mdredwanmojumdar-wq.github.io/growth-without-carbon/
+**Live page:** https://md-redwan-mojumdar.github.io/growth-without-carbon/
 
-The live page is a copy of `site/` in the [portfolio repository](https://github.com/mdredwanmojumdar-wq/mdredwanmojumdar-wq.github.io/tree/main/growth-without-carbon). After changing `site/`, copy it there too.
+The live page is a copy of `site/` in the [portfolio repository](https://github.com/md-redwan-mojumdar/md-redwan-mojumdar.github.io/tree/main/growth-without-carbon). After changing `site/`, copy it there too.
 
 ## Findings (2000 to 2022)
 
